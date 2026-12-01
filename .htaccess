@@ -1,0 +1,8 @@
+# Solo cacheo del index: es el que declara la versión de los módulos JS.
+# Cloudflare impone 4 h de caché en .js/.css, así que cada cambio de JS se
+# publica subiendo el ?v= en index.html y en los imports del grafo de módulos.
+<IfModule mod_headers.c>
+    <FilesMatch "\.html$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+</IfModule>

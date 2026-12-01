@@ -1,0 +1,26 @@
+# Editores y sistema
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Artefactos de compilación .NET
+api/bin/
+api/obj/
+api/.vs/
+**/bin/
+**/obj/
+.vs/
+
+# Configuración local con credenciales (Jwt:Key y cadena de conexión MySQL)
+api/appsettings.json
+api/appsettings.Local.json
+
+# Datos y respaldos del entorno local
+_users.json
+_backups/
+_logs/
+
+# Archivos que no se publican en el repositorio
+admin_arch.php
+Auditoria_Cumplimiento_Northwind.pdf
+Guia_Rapida_Northwind.pdf

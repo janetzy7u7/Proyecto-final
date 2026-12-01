@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+appsettings.Local.json
+# Contiene Jwt:Key y cadena de conexión reales; el ejemplo está en appsettings.example.json
+appsettings.json
