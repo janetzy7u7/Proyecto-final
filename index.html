@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sistema de Ventas Northwind</title>
   <link rel="stylesheet" href="css/styles.css" />
+  <!-- Respaldo en el navegador de las cabeceras de seguridad del .htaccess -->
+  <meta http-equiv="X-Frame-Options" content="DENY" />
+  <meta http-equiv="Content-Security-Policy" content="frame-ancestors 'none';" />
+  <script>
+    if (window.top !== window.self) {
+      window.top.location = window.self.location;
+    }
+  </script>
 </head>
 <body>
   <header class="topbar">
